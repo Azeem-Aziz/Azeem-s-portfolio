@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+    scroll-behavior: smooth;
+}
+
+.nav-main{
+    height: 85px;
+    background: rgba(191, 214, 196, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 70px 0 70px;
+    position: fixed;
+    top: 0%;
+    backdrop-filter: blur(5px);
+    z-index: 5;
+}
+
+.nav-logo a{
+    text-decoration: none;
+    color: #1A1C20;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.nav-links a{
+    text-decoration: none;
+    margin: 0 10px 0 10px;
+    font-size: 17px;
+    color: #1A1C20;
+    font-weight: 600;
+    transition: all 0.2s linear;
+    display: inline-block;
+}
+
+.nav-links a:hover{
+    text-decoration: underline;
+    color: #f9f9f9;
+    transform: scale(1.1);
+}
+
+
+
+
+#about-section{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 150px 100px 50px 100px;
+}
+
+h2{
+    font-size: 40px;
+    letter-spacing: 1px;
+    position: relative;
+    color: #1A1C20;
+}
+
+.about-h2 h2::after{
+    content: '';
+    position: absolute;
+    left: 25%;
+    top: 70px;
+    height: 5px;
+    width: 200px;
+    border-radius: 5px;
+    background-color:rgb(132, 170, 140) ;
+}
+
+.about-img{
+    height: 350px;
+    width: 350px;
+    margin-top: 50px;
+}
+
+.about-img img{
+    border-radius: 50%;
+    background-size: cover;
+}
+
+.about-para{
+    width: 100%;
+    margin: 30px;
+    line-height: 25px;
+    padding: 0 200px 0 200px;
+    color: #1A1C20;
+}
+
+.para2{
+    margin-top: 20px;
+}
+
+.about-links i{
+    font-size: 40px;
+    margin-left: 20px;
+    color: #588061;
+    cursor: pointer;
+    transition: all 0.2s linear;
+}
+
+.about-links i:hover{
+    transform: scale(1.1);
+}
+
+.about-links{
+    margin-bottom: 50px;
+}
+
+
+
+
+#project-section{
+    min-height: 100vh;
+    padding: 150px 150px 100px 150px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-h2 h2::after{
+    content: '';
+    position: absolute;
+    left: 22%;
+    top: 70px;
+    height: 5px;
+    width: 100px;
+    border-radius: 5px;
+    background-color:rgb(132, 170, 140) ;
+}
+
+.cards{
+    display: flex;
+    flex-direction: row;
+    height: auto;
+    margin-top: 100px;
+}
+
+.card{
+    padding: 10px;
+    text-align: center;
+    height: 400px;
+    width: 250px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    margin-right: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition:all 0.2s linear ;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+h4{
+    font-weight: 600;
+    margin: 5px;
+    font-size: 20px;
+    color: #1A1C20;
+}
+
+.card-para{
+    font-size: 16px;
+    padding: 5px;
+    color: #1A1C20;
+}
+
+
+
+
+#skill-section{
+    min-height: 50vh;
+    background-color: #f8f8f8;
+    padding: 100px;
+    padding-bottom: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skill-h2 h2::after{
+    content: '';
+    position: absolute;
+    left: 13%;
+    top: 70px;
+    height: 5px;
+    width: 80px;
+    border-radius: 5px;
+    background-color:rgb(132, 170, 140) ;
+}
+
+.skill-links{
+    margin-top: 100px;
+}
+
+.skill-links i{
+    font-size: 40px;
+    margin-left: 20px;
+    color: #588061;
+    cursor: pointer;
+    transition: all 0.2s linear;
+}
+
+.skill-links i:hover{
+    transform: scale(1.1);
+}
+
+
+
+
+#contact-section{
+    min-height: 40vh;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.contact-h2 h2::after{
+    content: '';
+    position: absolute;
+    left: 45%;
+    top: 70px;
+    height: 5px;
+    width: 130px;
+    border-radius: 5px;
+    background-color:rgb(132, 170, 140) ;
+}
+
+.contact-links{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.phone-link{
+    margin-right: 100px;
+}
+
+.phone-link p{
+    font-size: 18px;
+    color: #1A1C20;
+    margin-top: 20px;
+}
+
+.phone-link i{
+    font-size: 40px;
+    color: #588061;
+}
+
+.mail-link p{
+    font-size: 18px;
+    color: #1A1C20;
+    margin-top: 20px;
+}
+
+.mail-link i{
+    font-size: 40px;
+    color: #588061;
+}
+
+
+
+.footer-main{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #909090;
+    color:#ffffff ;
+}
